@@ -37,8 +37,6 @@ base_model = AutoModelForCausalLM.from_pretrained("mistralai/Mistral-7B-Instruct
 # Charger l'adaptateur fine-tuné
 model = PeftModel.from_pretrained(base_model, "TCHATCHOUA/mistral-finance-finetuned")
 tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.1")
-
-# ... (Voir le code complet dans le notebook)
 📊 Résultats
 Le modèle est capable de distinguer des nuances financières subtiles (ex: une baisse de coûts est positive, une baisse de revenus est négative) avec une précision supérieure au modèle de base.
 
